@@ -1,0 +1,58 @@
+﻿
+> website@0.1.0 lint
+> eslint
+
+
+C:\Users\ASUS\Desktop\website\src\app\contact\page.tsx
+  33:32  error  `'` can be escaped with `&apos;`, `&lsquo;`, `&#39;`, `&rsquo;`  react/no-unescaped-entities
+
+C:\Users\ASUS\Desktop\website\src\app\packages\page.tsx
+  184:102  error  `'` can be escaped with `&apos;`, `&lsquo;`, `&#39;`, `&rsquo;`  react/no-unescaped-entities
+
+C:\Users\ASUS\Desktop\website\src\app\page.tsx
+  5:22  warning  'Check' is defined but never used       @typescript-eslint/no-unused-vars
+  8:86  warning  'heroReveal' is defined but never used  @typescript-eslint/no-unused-vars
+
+C:\Users\ASUS\Desktop\website\src\app\projects\[slug]\page.tsx
+   15:48  error  Unexpected any. Specify a different type                         @typescript-eslint/no-explicit-any
+   30:39  error  Unexpected any. Specify a different type                         @typescript-eslint/no-explicit-any
+  104:28  error  `'` can be escaped with `&apos;`, `&lsquo;`, `&#39;`, `&rsquo;`  react/no-unescaped-entities
+
+C:\Users\ASUS\Desktop\website\src\app\projects\page.tsx
+  75:57  warning  'idx' is defined but never used           @typescript-eslint/no-unused-vars
+  78:51  error    Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+  78:88  error    Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+
+C:\Users\ASUS\Desktop\website\src\components\ui\animated-content.tsx
+  12:12  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+
+C:\Users\ASUS\Desktop\website\src\components\ui\glsl-hills.tsx
+  22:9  warning  Compilation Skipped: Inline `class` declarations are not supported
+
+Move class declarations outside of components/hooks.
+
+C:\Users\ASUS\Desktop\website\src\components\ui\glsl-hills.tsx:22:9
+   20 |
+   21 |         // Plane class
+>  22 |         class Plane {
+      |         ^^^^^^^^^^^^^
+>  23 |             uniforms: { [key: string]: THREE.IUniform };
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+>  24 |             mesh: THREE.Mesh;
+      ΓÇª
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 166 |             }
+      | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 167 |         }
+      | ^^^^^^^^^^ Inline `class` declarations are not supported
+  168 |
+  169 |         // Three.js setup
+  170 |         const renderer = new THREE.WebGLRenderer({ canvas: canvasRef.current, antialias: false, alpha: true });
+
+  react-hooks/unsupported-syntax
+
+C:\Users\ASUS\Desktop\website\src\components\ui\interactive-image-accordion.tsx
+  54:13  warning  Using `<img>` could result in slower LCP and higher bandwidth. Consider using `<Image />` from `next/image` or a custom image loader to automatically optimize images. This may incur additional usage or cost from your provider. See: https://nextjs.org/docs/messages/no-img-element  @next/next/no-img-element
+
+Γ£û 13 problems (8 errors, 5 warnings)
+
